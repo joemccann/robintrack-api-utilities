@@ -13,7 +13,7 @@
 	"author": "",
 	"license": "MIT",
 	"dependencies": {
-		"async-csv": "^2.1.3",
+		"async-csv": "^3.0.0",
 		"node-fetch": "^2.6.0"
 	},
 	"devDependencies": {
